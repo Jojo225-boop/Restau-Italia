@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Connexion - Baobab Bella Italia</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="login-body">
+
+    <header>
+         <nav class="navbar">
+                <h2>Bella Italia</h2>
+            <ul class="menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="login.html">Login</a></li>
+                <li><a href="backoffice.html">Backoffice</a></li>
+            </ul>
+         </nav>
+    </header>
+
+    <main class="login-container">
+        <section class="login-box">
+            <h1 class="login-title">Connexion</h1>
+
+            <form action="backoffice.html" method="GET"> 
+                
+                <div class="input-box">
+                    <label for="email-field" class="sr-only">Email</label>
+                    <i class="fa fa-envelope"></i>
+                    <input type="email" id="email-field" name="email" placeholder="Email" required>
+                </div>
+
+                <div class="input-box">
+                    <label for="password-field" class="sr-only">Mot de passe</label>
+                    <i class="fa fa-lock"></i>
+                    <input type="password" id="password-field" name="password" placeholder="Mot de passe" required>
+                </div>
+
+                <div class="options-group">
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember" name="remember">
+                        <label for="remember">Se souvenir de moi</label>
+                    </div>
+                    
+                    <div class="forgot-link">
+                        <a href="#" class="forgot-pw">Mot de passe oublié ?</a>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-login">Se connecter</button>
+
+                <p class="back">
+                    <a href="index.html">← Retour à l'accueil</a> 
+                </p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Bella Italia - Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
