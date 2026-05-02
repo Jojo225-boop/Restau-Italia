@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Baobab Bella Italia</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="backoffice-body">
+
+   
+
+    <div class="dashboard-wrapper">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <span class="logo">Bella Italia</span>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul>
+                    <li class="active">
+                        <a href="#"><i class="fa-solid fa-chart-line"></i> Tableau de bord</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fa-solid fa-utensils"></i> Menu</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fa-solid fa-cart-shopping"></i> Commandes</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fa-solid fa-users"></i> Clients</a>
+                    </li>
+                    <li>
+                        <a href="#"><i class="fa-solid fa-gear"></i> Paramètres</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="login.html" class="btn-logout">
+                    <i class="fa-solid fa-right-from-bracket"></i> Déconnexion
+                </a>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header class="content-header">
+                <h1>Tableau de bord</h1>
+                <div class="user-info">
+                    <span>Admin Baobab</span>
+                    <div class="avatar">
+                        <i class="fa-solid fa-circle-user"></i>
+                    </div>
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+                    <div>
+                        <span class="stat-label">Commandes</span>
+                        <span class="stat-value">126</span>
+                    </div>
+                </div>
+                <div class="stat-card highlight">
+                    <div class="stat-icon"><i class="fa-solid fa-money-bill-trend-up"></i></div>
+                    <div>
+                        <span class="stat-label">Revenus</span>
+                        <span class="stat-value">5 320 FCFA</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-user-group"></i></div>
+                    <div>
+                        <span class="stat-label">Clients</span>
+                        <span class="stat-value">582</span>
+                    </div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon"><i class="fa-solid fa-star"></i></div>
+                    <div>
+                        <span class="stat-label">Avis</span>
+                        <span class="stat-value">4.8</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="data-section">
+                <h2>Commandes récentes</h2>
+                <div class="table-container">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Client</th>
+                                <th>Date</th>
+                                <th>Statut</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>#001</td>
+                                <td>Harla Mbila</td>
+                                <td>16/03/2026</td>
+                                <td><span class="status done">Terminée</span></td>
+                                <td>15.000 FCFA</td>
+                            </tr>
+                            <tr>
+                                <td>#002</td>
+                                <td>Dote Flayna</td>
+                                <td>15/03/2026</td>
+                                <td><span class="status pending">En attente</span></td>
+                                <td>25.000 FCFA</td>
+                            </tr>
+                            <tr>
+                                <td>#003</td>
+                                <td>Jean Kouassi</td>
+                                <td>15/03/2026</td>
+                                <td><span class="status done">Terminée</span></td>
+                                <td>40.000 FCFA</td>
+                            </tr>
+                            <tr>
+                                <td>#004</td>
+                                <td>Marie Koné</td>
+                                <td>14/03/2026</td>
+                                <td><span class="status cancel">Annulée</span></td>
+                                <td>50.000 FCFA</tr>
+                            </tr>
+                            <tr>
+                                <td>#005</td>
+                                <td>Oumar Sylla</td>
+                                <td>14/03/2026</td>
+                                <td><span class="status done">Terminée</span></td>
+                                <td>65.000 FCFA</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+    <footer class="footer-backoffice">
+        <p>© 2026 Bella Italia - Tous droits réservés</p>
+    </footer>
+
+</body>
+</html>
